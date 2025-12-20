@@ -37,17 +37,29 @@ It represents a basic school website layout with notices, gallery, toppers, and 
 
 
 SchoolWeb/
+
 │
+
 ├── index.html
+
 ├── css/
+
 │ └── style.css
+
 ├── imgs/
+
 │ ├── logo.png
+
 │ ├── slider.png
+
 │ ├── about-us.png
+
 │ ├── topper.png
+
 │ ├── gallery.png
+
 │ └── social media icons
+
 
 
 --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
